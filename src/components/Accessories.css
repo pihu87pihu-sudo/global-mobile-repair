@@ -1,0 +1,38 @@
+.accessories {
+  padding: 60px 20px;
+  background: #ffffff;
+}
+
+.accessories-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.accessories h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.accessories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.accessory-card {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.accessory-card h3 {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .accessories-grid {
+    grid-template-columns: 1fr;
+  }
+}
