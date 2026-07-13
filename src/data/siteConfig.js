@@ -1,5 +1,5 @@
 export const siteConfig = {
-  companyName: "GLOBAL MOBILE REPAIR",
+ companyName: "GLOBAL MOBILE REPAIR NANDU",
 
   phone: "+919999999999",
 

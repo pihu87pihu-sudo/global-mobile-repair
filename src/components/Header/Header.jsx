@@ -8,7 +8,7 @@ function Header() {
       {/* Top Bar */}
       <div className="top-bar">
         <div className="logo-section">
-          <div className="logo-box">GMR</div>
+          <div className="logo-box">GMRN</div>
 
           <div className="company-info">
             <h1>{siteConfig.companyName}</h1>
