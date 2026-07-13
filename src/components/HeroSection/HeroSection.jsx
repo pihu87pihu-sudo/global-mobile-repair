@@ -1,5 +1,6 @@
 import "./HeroSection.css";
 import heroImage from "../../assets/images/hero-banner.jpg";
+import { Link } from "react-router-dom";
 
 function HeroSection() {
   return (
@@ -34,12 +35,12 @@ function HeroSection() {
             Call Now
           </a>
 
-          <a
-            href="/book-technician"
+          <Link
+            to="/book-technician"
             className="hero-book"
           >
             Book Technician
-          </a>
+          </Link>
         </div>
       </div>
     </section>
